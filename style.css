@@ -1,0 +1,67 @@
+@font-face {
+    font-family: hello;
+    src: url(./Dangernight-vnZ5y.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+div{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(224, 228, 230);
+}
+#hero{
+    
+    height: 100px;
+    text-align: center;
+    background-color: rgb(229, 248, 248);
+    font-family: Arial, Helvetica, sans-serif;
+font-size: 40px;
+font-weight: 100;
+}
+p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 100;
+}
+#hero2{
+    text-align: center;
+    background-color: rgb(245, 245, 239);
+    height: 100px;
+}
+#hero3{
+    text-align: center;
+    background-color: cornsilk;
+    height: 200px;
+}
+.villain {
+background-color: aliceblue;
+}
+#hero4{
+    text-align: center;
+    background-color: rgb(230, 247, 218);
+    height: 190px;}
+    .you{
+background-color: rgb(238, 241, 245);
+background: aliceblue;
+}
+#hero5{
+    text-align: center;
+    background-color: rgb(231, 237, 216);
+    height: 190px;}
+    .me{
+background-color: rgb(235, 243, 253);
+}
+#hero6{
+    text-align: center;
+    background-color: rgb(235, 225, 231);
+    height: 190px;}
+    .us{
+background-color: rgb(235, 243, 253);
+}
